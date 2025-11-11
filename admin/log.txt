@@ -1,0 +1,2 @@
+{"orders":[{"pro_name":"iPhone 16","total_qty":1,"total_price":"1200.0"}]}
+{"orders":[{"pro_name":"iPhone 16","total_qty":2,"total_price":"1200.0"}]}
